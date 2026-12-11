@@ -119,7 +119,9 @@ A BYOS suffix lives on a domain owned by a third party, not by the project. The 
 
 ## Deploy anywhere
 
-Every platform starts the same way: one record in the console. Cloudflare Workers and Pages, Vercel, Netlify, GitHub Pages, Firebase Hosting, or the box under your desk: if it takes a DNS record, it works. ALIAS and HTTPS support makes apex setups easy too.
+Every platform starts the same way: one record in the console. Cloudflare Workers and Pages, Vercel, Netlify, GitHub Pages, Firebase Hosting, [Floo](https://getfloo.com), or the box under your desk: if it takes a DNS record, it works. ALIAS and HTTPS support makes apex setups easy too.
+
+For example, you can build and run a web app on Floo, with managed Postgres, sign-in, scheduled jobs, and storage, then point your PFS name at the deployed app by adding its DNS record in the console.
 
 No hardware yet? [SEUS Light Servers](https://publicfreesuffix.org/blog/introducing-seus-light-servers/) give every active community member a free IPv6-only Linux box, one shared vCPU, 512 MB of memory, 5 GB of disk, and a real IPv6 address, for learning Linux, networking, and containers. Request yours at [s.eus/shift/create](https://s.eus/shift/create).
 
